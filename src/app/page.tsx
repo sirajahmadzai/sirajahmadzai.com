@@ -309,7 +309,7 @@ export default function HomePage() {
                         <Phone className="h-5 w-5 text-primary" />
                         <div>
                           <p className="font-medium">Phone</p>
-                          <p className="text-muted-foreground">+1 (613) 709-2285</p>
+                          <p className="text-muted-foreground">+1 (343) 842-4444</p>
                         </div>
                       </div>
                       <div className="flex items-center gap-3">
